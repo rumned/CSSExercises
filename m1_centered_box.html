@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>M1 Exercise: Centered Content Box</title>
+    <style>
+      h2 {
+        text-align: center;
+      }
+      p {
+        text-align: justify;
+      }
+      .content-box {
+        width: 80%;
+        max-width: 600px;
+        background-color: #f0f0f0;
+        padding: 20px;
+        border: 2px solid #333;
+        border-radius: 10px;
+        margin: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="content-box">
+      <h2>Centered Content Box</h2>
+      <p>
+        When there is only one value specified in CSS properties that can take
+        more than one value, that value is applied to all 4 sides. An example of
+        this is when "margin: auto" the margin would be auto on all 4 sides.
+        Now, what would happen when you set the margin as "margin: 0 auto"?
+        Also, notice that the header of this div and the paragraph have
+        different alignment. Can you try recalling how to set this?
+      </p>
+      <p>
+        Remember: you have to specify width+style (color is optional) when you
+        use only "border", if you want to separate the properties you have to
+        use border-width border-style border-color
+      </p>
+    </div>
+    <div>
+      <p>
+        Reference box to see what would happen when you play around with the box
+        above
+      </p>
+    </div>
+  </body>
+</html>

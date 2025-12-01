@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Card Layout</title>
+    <style>
+      .card {
+        width: 300px;
+        border: 1px solid #ddd;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+        box-shadow: 1px 4px;
+        margin: 200px auto;
+      }
+      .card img {
+        width: 100%;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+      }
+      .box {
+        padding: 1em;
+        margin: 1px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img src="https://placedog.net/640/480?r" alt="A random dog image" />
+      <div class="box">
+        <h3>Dogs</h3>
+        <p>
+          To set only select corners you have to specify the property like
+          this:"border-top-left-radius"
+        </p>
+        <p>
+          Box shadow needs 2 values at the minimum: h-offset and v-offset.
+          (Basically x and y axis) Positive values for h-offset goes right, but
+          goes down for v-offset.
+        </p>
+        <p>
+          I controlled the width of the image and the text content using 2 divs,
+          but I am not sure if this is the intended outcome.
+        </p>
+        <p>
+          <a
+            href="https://www.linkedin.com/in/mohammad-ramdzuanny-bin-musram-rakunman-15aa271b1/"
+            target="_blank"
+          >
+            Learn More</a
+          >
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
